@@ -11,56 +11,56 @@ The games and tools below run in your browser with nothing to install, and they 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://kybamboo.github.io/Crystal-Front/Crystal_Front.html"><img src="https://kybamboo.github.io/shots/crystal-front.jpg" alt="Crystal Front"></a><br>
+      <a href="https://kybamboo.github.io/Crystal-Front/"><img src="https://kybamboo.github.io/shots/crystal-front.jpg" alt="Crystal Front"></a><br>
       <b>💎 Crystal Front</b><br>
       3D real-time strategy. The enemy commanders are neural networks that learn from your matches.<br>
-      <a href="https://kybamboo.github.io/Crystal-Front/Crystal_Front.html">Play</a> · <a href="https://github.com/KyBamboo/Crystal-Front">Source</a>
+      <a href="https://kybamboo.github.io/Crystal-Front/">Play</a> · <a href="https://github.com/KyBamboo/Crystal-Front">Source</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://kybamboo.github.io/JUMPMASTER/jumpmaster.html"><img src="https://kybamboo.github.io/shots/jumpmaster.jpg" alt="JUMPMASTER"></a><br>
+      <a href="https://kybamboo.github.io/JUMPMASTER/"><img src="https://kybamboo.github.io/shots/jumpmaster.jpg" alt="JUMPMASTER"></a><br>
       <b>🪂 JUMPMASTER</b><br>
       Jump behind the lines, hit the objective, make the helicopter before the exfil window closes.<br>
-      <a href="https://kybamboo.github.io/JUMPMASTER/jumpmaster.html">Play</a> · <a href="https://github.com/KyBamboo/JUMPMASTER">Source</a>
+      <a href="https://kybamboo.github.io/JUMPMASTER/">Play</a> · <a href="https://github.com/KyBamboo/JUMPMASTER">Source</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://kybamboo.github.io/Carrier-Trap/Carrier_Trap.html"><img src="https://kybamboo.github.io/shots/carrier-trap.jpg" alt="Carrier Trap"></a><br>
+      <a href="https://kybamboo.github.io/Carrier-Trap/"><img src="https://kybamboo.github.io/shots/carrier-trap.jpg" alt="Carrier Trap"></a><br>
       <b>🛬 Carrier Trap</b><br>
       Fly the ball, catch the three-wire, and get graded by the LSO on every pass.<br>
-      <a href="https://kybamboo.github.io/Carrier-Trap/Carrier_Trap.html">Play</a> · <a href="https://github.com/KyBamboo/Carrier-Trap">Source</a>
+      <a href="https://kybamboo.github.io/Carrier-Trap/">Play</a> · <a href="https://github.com/KyBamboo/Carrier-Trap">Source</a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://kybamboo.github.io/Tippet-Bird/Tippet_Bird.html"><img src="https://kybamboo.github.io/shots/tippet-bird.jpg" alt="Tippet Bird"></a><br>
+      <a href="https://kybamboo.github.io/Tippet-Bird/"><img src="https://kybamboo.github.io/shots/tippet-bird.jpg" alt="Tippet Bird"></a><br>
       <b>🐦 Tippet Bird</b><br>
       Race birds through rings over backyards, down the creek and off the mountain.<br>
-      <a href="https://kybamboo.github.io/Tippet-Bird/Tippet_Bird.html">Play</a> · <a href="https://github.com/KyBamboo/Tippet-Bird">Source</a>
+      <a href="https://kybamboo.github.io/Tippet-Bird/">Play</a> · <a href="https://github.com/KyBamboo/Tippet-Bird">Source</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://kybamboo.github.io/Vector-Lander/vector-lander.html"><img src="https://kybamboo.github.io/shots/vector-lander.jpg" alt="Vector Lander"></a><br>
+      <a href="https://kybamboo.github.io/Vector-Lander/"><img src="https://kybamboo.github.io/shots/vector-lander.jpg" alt="Vector Lander"></a><br>
       <b>🚀 Vector Lander</b><br>
       Land an Apollo-style lander on seven worlds, in vector wireframe. 71 KB.<br>
-      <a href="https://kybamboo.github.io/Vector-Lander/vector-lander.html">Play</a> · <a href="https://github.com/KyBamboo/Vector-Lander">Source</a>
+      <a href="https://kybamboo.github.io/Vector-Lander/">Play</a> · <a href="https://github.com/KyBamboo/Vector-Lander">Source</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://kybamboo.github.io/SINKHOLE/Sinkhole.html"><img src="https://kybamboo.github.io/shots/sinkhole.jpg" alt="SINKHOLE"></a><br>
+      <a href="https://kybamboo.github.io/SINKHOLE/"><img src="https://kybamboo.github.io/shots/sinkhole.jpg" alt="SINKHOLE"></a><br>
       <b>⛏️ SINKHOLE</b><br>
       Dig holes, trap robots, grab every gold bar. Eight levels.<br>
-      <a href="https://kybamboo.github.io/SINKHOLE/Sinkhole.html">Play</a> · <a href="https://github.com/KyBamboo/SINKHOLE">Source</a>
+      <a href="https://kybamboo.github.io/SINKHOLE/">Play</a> · <a href="https://github.com/KyBamboo/SINKHOLE">Source</a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://kybamboo.github.io/Updraft/Updraft.html"><img src="https://kybamboo.github.io/shots/updraft.jpg" alt="Updraft"></a><br>
+      <a href="https://kybamboo.github.io/Updraft/"><img src="https://kybamboo.github.io/shots/updraft.jpg" alt="Updraft"></a><br>
       <b>✈️ Updraft</b><br>
       A paper plane loose in a twelve-room house. Ride the vents, touch nothing.<br>
-      <a href="https://kybamboo.github.io/Updraft/Updraft.html">Play</a> · <a href="https://github.com/KyBamboo/Updraft">Source</a>
+      <a href="https://kybamboo.github.io/Updraft/">Play</a> · <a href="https://github.com/KyBamboo/Updraft">Source</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://kybamboo.github.io/The-Paper-Route/paper-route.html"><img src="https://kybamboo.github.io/shots/paper-route.jpg" alt="The Paper Route"></a><br>
+      <a href="https://kybamboo.github.io/The-Paper-Route/"><img src="https://kybamboo.github.io/shots/paper-route.jpg" alt="The Paper Route"></a><br>
       <b>📰 The Paper Route</b><br>
       Deliver the morning paper on one street, Monday to Sunday.<br>
-      <a href="https://kybamboo.github.io/The-Paper-Route/paper-route.html">Play</a> · <a href="https://github.com/KyBamboo/The-Paper-Route">Source</a>
+      <a href="https://kybamboo.github.io/The-Paper-Route/">Play</a> · <a href="https://github.com/KyBamboo/The-Paper-Route">Source</a>
     </td>
     <td width="33%"></td>
   </tr>
