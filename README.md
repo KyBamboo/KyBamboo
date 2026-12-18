@@ -1,10 +1,25 @@
 ## 🎋 KyBamboo
 
 **Small, fast, hand-built.**
-Games and training tools that each fit in one HTML file, tiny native software, and RF & hardware.
-The games and tools below run in your browser with nothing to install, and they work offline.
+Free CAD in your browser, games and tools that each fit in one HTML file, native Windows software, and RF & hardware.
+The games and tools below run in your browser with nothing to install.
 
 🔗 **[kybamboo.github.io](https://kybamboo.github.io)**
+
+### CAD
+
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <a href="https://tarazedcad.com/"><img src="https://kybamboo.github.io/shots/tarazedcad.jpg" alt="TarazedCad"></a>
+    </td>
+    <td valign="top">
+      <b>📐 TarazedCad</b><br>
+      Free and easy 3D CAD that runs in your browser, with nothing to install and no account. Sketch and pull solids, change any step in the timeline, put parts together with joints, fold sheet metal, and make drawings and renders. STEP, STL, OBJ and 3MF in and out; your designs stay on your computer. Open source, MIT.<br>
+      <a href="https://tarazedcad.com/">Open tarazedcad.com</a> · <a href="https://github.com/KyBamboo/TarazedCad-Web">GitHub</a>
+    </td>
+  </tr>
+</table>
 
 ### Play in your browser
 
@@ -21,6 +36,26 @@ The games and tools below run in your browser with nothing to install, and they 
       <b>🪂 JUMPMASTER</b><br>
       Jump behind the lines, hit the objective, make the helicopter before the exfil window closes.<br>
       <a href="https://kybamboo.github.io/JUMPMASTER/">Play</a> · <a href="https://github.com/KyBamboo/JUMPMASTER">Source</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://kybamboo.github.io/Grinder/"><img src="https://kybamboo.github.io/shots/grinder.jpg" alt="Grinder"></a><br>
+      <b>🐱 Grinder</b><br>
+      A cat in a 1917 biplane grinds Catville's evil birds into feather dust, propeller first.<br>
+      <a href="https://kybamboo.github.io/Grinder/">Play</a> · <a href="https://github.com/KyBamboo/Grinder">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://kybamboo.github.io/SixKings/"><img src="https://kybamboo.github.io/shots/six-kings.jpg" alt="Six Kings"></a><br>
+      <b>♚ Six Kings</b><br>
+      Chess for two to six players on one board. Every seat can be a person or an AI.<br>
+      <a href="https://kybamboo.github.io/SixKings/">Play</a> · <a href="https://github.com/KyBamboo/SixKings">Source</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://kybamboo.github.io/FLAGFALL/"><img src="https://kybamboo.github.io/shots/flagfall.jpg" alt="FLAGFALL"></a><br>
+      <b>🚩 FLAGFALL</b><br>
+      Hide your flag, hunt theirs. Every piece is a secret until it fights.<br>
+      <a href="https://kybamboo.github.io/FLAGFALL/">Play</a> · <a href="https://github.com/KyBamboo/FLAGFALL">Source</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://kybamboo.github.io/Carrier-Trap/"><img src="https://kybamboo.github.io/shots/carrier-trap.jpg" alt="Carrier Trap"></a><br>
@@ -77,6 +112,20 @@ The games and tools below run in your browser with nothing to install, and they 
       <a href="https://kybamboo.github.io/CalcBoy/calcboy.html">Open</a> · <a href="https://github.com/KyBamboo/CalcBoy">Source</a>
     </td>
     <td width="33%" valign="top">
+      <a href="https://kybamboo.github.io/IRIG-Ch4-Matrix-Editor/"><img src="https://kybamboo.github.io/shots/ch4-matrix-editor.jpg" alt="IRIG Ch. 4 Matrix Editor"></a><br>
+      <b>📡 IRIG Ch. 4 Matrix Editor</b><br>
+      Builds an IRIG 106 Chapter 4 PCM matrix from symbols and sample rates, wasting the least bit rate.<br>
+      <a href="https://kybamboo.github.io/IRIG-Ch4-Matrix-Editor/">Open</a> · <a href="https://github.com/KyBamboo/IRIG-Ch4-Matrix-Editor">Source</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://kybamboo.github.io/Helios-Web/"><img src="https://kybamboo.github.io/shots/helios.jpg" alt="Helios"></a><br>
+      <b>📈 Helios</b><br>
+      Stock charts with 13 studies and 251 moving averages. Bring a free data key or your own Yahoo relay.<br>
+      <a href="https://kybamboo.github.io/Helios-Web/">Open</a> · <a href="https://github.com/KyBamboo/Helios-Web">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <a href="https://kybamboo.github.io/Rocket-Factory/Rocket_Factory.html"><img src="https://kybamboo.github.io/shots/rocket-factory.jpg" alt="Rocket Factory"></a><br>
       <b>🏭 Rocket Factory</b><br>
       Training game: how a sounding rocket gets built, tested, launched and heard from.<br>
@@ -88,6 +137,7 @@ The games and tools below run in your browser with nothing to install, and they 
       Flashcards and practice exams for FCC commercial and amateur radio licenses.<br>
       <a href="https://kybamboo.github.io/Hoist/Hoist.html">Open</a> · <a href="https://github.com/KyBamboo/Hoist">Source</a>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -100,8 +150,21 @@ The games and tools below run in your browser with nothing to install, and they 
     </td>
     <td valign="top">
       <b>🎬 GVG Player</b><br>
-      A video, music and picture player for Windows, written in C with decoders of its own: HEVC, H.264, MPEG-2, AAC, FLAC, AC-3, the WMA family and more, checked bit-exact against the official conformance streams. One <code>gvg.exe</code> of about 6 MB, no C runtime, no codec packs.<br>
+      A video, music, picture and 3D model player for Windows, written in C with decoders of its own: HEVC, H.264, MPEG-2, AAC, FLAC, AC-3, the WMA family and more, checked bit-exact against the official conformance streams. One <code>gvg.exe</code> of about 7 MB, no C runtime, no codec packs.<br>
       <a href="https://github.com/KyBamboo/GVG-Video-Player">Source &amp; build</a> · <a href="https://github.com/KyBamboo/GVG-Video-Player/blob/main/docs/how-it-works.md">How it works</a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <a href="https://github.com/KyBamboo/ApexRec"><img src="https://kybamboo.github.io/shots/apexrec.jpg" alt="ApexRec"></a>
+    </td>
+    <td valign="top">
+      <b>⏺️ ApexRec</b><br>
+      A screen and audio recorder for Windows 10 and 11 in one managed exe: full screen or an area, system audio and a mic, H.264 or H.265 with AAC in a crash-safe MP4. Its default encoders are ApexCodec, written in pure C#.<br>
+      <a href="https://github.com/KyBamboo/ApexRec">Source &amp; build</a> · <a href="https://github.com/KyBamboo/ApexCodec">ApexCodec</a>
     </td>
   </tr>
 </table>
@@ -110,6 +173,5 @@ The games and tools below run in your browser with nothing to install, and they 
 
 - **Forge:** tiny native software in C and x86 assembly (ToolForge, PixelForge, MeshForge, ConnectorForge)
 - **RF & hardware:** a 24 GHz Doppler chronograph, a GPS-disciplined clock, antenna and EM design
-- **Helios:** market charting on a custom SkiaSharp chart engine
 
 More on **[kybamboo.github.io](https://kybamboo.github.io)** · 📫 [CaptainKyBoy@gmail.com](mailto:CaptainKyBoy@gmail.com)
