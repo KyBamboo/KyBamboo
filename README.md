@@ -15,8 +15,8 @@ The games and tools below run in your browser with nothing to install.
     </td>
     <td valign="top">
       <b>📐 TarazedCad</b><br>
-      Free and easy 3D CAD that runs in your browser, with nothing to install and no account. Sketch and pull solids, change any step in the timeline, put parts together with joints, fold sheet metal, and make drawings and renders. STEP, STL, OBJ and 3MF in and out; your designs stay on your computer. Open source, MIT.<br>
-      <a href="https://tarazedcad.com/">Open tarazedcad.com</a> · <a href="https://github.com/KyBamboo/TarazedCad-Web">GitHub</a>
+      Free and easy parametric 3D CAD on its own geometry kernel. Use it in your browser with nothing to install and no account, or download the Windows program. Constraint sketches, a feature timeline, assemblies, sheet metal, drawings, renders, and water and airflow simulation. STEP in and out; free for any use, commercial too. Open source, MIT.<br>
+      <a href="https://tarazedcad.com/">Open tarazedcad.com</a> · <a href="https://github.com/KyBamboo/TarazedCad/releases/latest">Download for Windows</a> · <a href="https://github.com/KyBamboo/TarazedCad">Source</a>
     </td>
   </tr>
 </table>
@@ -118,13 +118,19 @@ The games and tools below run in your browser with nothing to install.
       <a href="https://kybamboo.github.io/IRIG-Ch4-Matrix-Editor/">Open</a> · <a href="https://github.com/KyBamboo/IRIG-Ch4-Matrix-Editor">Source</a>
     </td>
     <td width="33%" valign="top">
+      <a href="https://kybamboo.github.io/Null-Modem/"><img src="https://kybamboo.github.io/shots/null-modem.jpg" alt="Null Modem"></a><br>
+      <b>🔌 Null Modem</b><br>
+      A serial terminal that also sends files and whole folders over the same cable, every byte checked.<br>
+      <a href="https://kybamboo.github.io/Null-Modem/">Open</a> · <a href="https://github.com/KyBamboo/Null-Modem">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <a href="https://kybamboo.github.io/Helios-Web/"><img src="https://kybamboo.github.io/shots/helios.jpg" alt="Helios"></a><br>
       <b>📈 Helios</b><br>
       Stock charts with 13 studies and 251 moving averages. Bring a free data key or your own Yahoo relay.<br>
       <a href="https://kybamboo.github.io/Helios-Web/">Open</a> · <a href="https://github.com/KyBamboo/Helios-Web">Source</a>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://kybamboo.github.io/Rocket-Factory/Rocket_Factory.html"><img src="https://kybamboo.github.io/shots/rocket-factory.jpg" alt="Rocket Factory"></a><br>
       <b>🏭 Rocket Factory</b><br>
@@ -137,7 +143,6 @@ The games and tools below run in your browser with nothing to install.
       Flashcards and practice exams for FCC commercial and amateur radio licenses.<br>
       <a href="https://kybamboo.github.io/Hoist/Hoist.html">Open</a> · <a href="https://github.com/KyBamboo/Hoist">Source</a>
     </td>
-    <td width="33%"></td>
   </tr>
 </table>
 
